@@ -1,0 +1,9 @@
+# tradingview-screener PyPI'dan kalktığında borsapy'nin içe aktarılabilmesi için yer tutucu.
+# Yalnızca update-data.yml'deki yedek kurulumda, gerçek paket kurulamazsa kurulur.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradingview-screener"
+version = "0.0.0+stub"
