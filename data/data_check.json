@@ -1,18 +1,197 @@
 {
- "checked_at": "2026-12-08T19:36+00:00",
- "status": "warn",
- "blocks": [],
+ "checked_at": "2026-12-09T20:10+00:00",
+ "status": "blocked",
+ "blocks": [
+  "piyasa değeri boş olan hisse oranı %0 → %15.",
+  "Çekilemeyen hisse sayısı 14 → 38.",
+  "29 hissede son bilanço dönemi geriye gitti."
+ ],
  "warnings": [
   {
-   "symbol": "MARMR",
+   "symbol": "AKFYE",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2024Q3)"
+  },
+  {
+   "symbol": "AKHAN",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "AKSGY",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "ALKLC",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "AVHOL",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AVOD",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AVPGY",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AVTUR",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AYCES",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AYEN",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "AYGAZ",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "BAGFS",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "BAHKM",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "BAKAB",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "BALSU",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q1 → 2025Q3)"
+  },
+  {
+   "symbol": "CWENE",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "DNISI",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2024Q3)"
+  },
+  {
+   "symbol": "DOFER",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "DOGUB",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "KATMR",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "MTRKS",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "MZHLD",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "OYLUM",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "SASA",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "SKBNK",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2023Q3)"
+  },
+  {
+   "symbol": "SOKE",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2024Q3)"
+  },
+  {
+   "symbol": "SOKM",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "SSAAT",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2023Q4)"
+  },
+  {
+   "symbol": "TABGD",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2023Q3)"
+  },
+  {
+   "symbol": "TCELL",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "TRCAS",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "TRENJ",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "TRGYO",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "TRMET",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2024Q3)"
+  },
+  {
+   "symbol": "TSGYO",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "VAKKO",
    "kind": "period_back",
    "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
   }
  ],
- "warning_count": 1,
+ "warning_count": 36,
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-07T19:27+00:00",
- "rejected_updated_at": null
+ "previous_updated_at": "2026-12-08T19:36+00:00",
+ "rejected_updated_at": "2026-12-09T20:10+00:00"
 }
