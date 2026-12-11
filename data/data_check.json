@@ -1,39 +1,18 @@
 {
- "checked_at": "2026-12-10T19:13+00:00",
+ "checked_at": "2026-12-11T19:50+00:00",
  "status": "warn",
  "blocks": [],
  "warnings": [
   {
-   "symbol": "AAGYO",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  },
-  {
-   "symbol": "RODRG",
+   "symbol": "EKOS",
    "kind": "period_back",
    "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
   }
  ],
- "warning_count": 2,
- "notes": [
-  {
-   "symbol": "BUCIM",
-   "kind": "split",
-   "text": "Muhtemel bedelsiz/bölünme: fiyat %-59, piyasa değeri %+23"
-  },
-  {
-   "symbol": "ONCSM",
-   "kind": "split",
-   "text": "Muhtemel bedelsiz/bölünme: fiyat %-92, piyasa değeri %+0"
-  },
-  {
-   "symbol": "PSDTC",
-   "kind": "split",
-   "text": "Muhtemel bedelsiz/bölünme: fiyat %-48, piyasa değeri %+4"
-  }
- ],
+ "warning_count": 1,
+ "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-08T19:36+00:00",
+ "previous_updated_at": "2026-12-10T19:13+00:00",
  "rejected_updated_at": null
 }
