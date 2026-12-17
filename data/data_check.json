@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-16T19:40+00:00",
+ "checked_at": "2026-12-17T19:32+00:00",
  "status": "warn",
  "blocks": [],
  "warnings": [
   {
-   "symbol": "FRIGO",
+   "symbol": "DOGUB",
    "kind": "period_back",
    "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
   }
@@ -13,6 +13,6 @@
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-15T19:20+00:00",
+ "previous_updated_at": "2026-12-16T19:40+00:00",
  "rejected_updated_at": null
 }
