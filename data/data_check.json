@@ -1,12 +1,18 @@
 {
- "checked_at": "2026-12-20T19:18+00:00",
- "status": "ok",
+ "checked_at": "2026-12-21T20:01+00:00",
+ "status": "warn",
  "blocks": [],
- "warnings": [],
- "warning_count": 0,
+ "warnings": [
+  {
+   "symbol": "AKMGY",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  }
+ ],
+ "warning_count": 1,
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-19T19:14+00:00",
+ "previous_updated_at": "2026-12-20T19:18+00:00",
  "rejected_updated_at": null
 }
