@@ -1,18 +1,12 @@
 {
- "checked_at": "2026-12-22T19:33+00:00",
- "status": "warn",
+ "checked_at": "2026-12-23T19:32+00:00",
+ "status": "ok",
  "blocks": [],
- "warnings": [
-  {
-   "symbol": "AHGAZ",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  }
- ],
- "warning_count": 1,
+ "warnings": [],
+ "warning_count": 0,
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-21T20:01+00:00",
+ "previous_updated_at": "2026-12-22T19:33+00:00",
  "rejected_updated_at": null
 }
