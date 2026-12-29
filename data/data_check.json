@@ -1,53 +1,12 @@
 {
- "checked_at": "2026-12-28T20:11+00:00",
- "status": "warn",
+ "checked_at": "2026-12-29T19:55+00:00",
+ "status": "ok",
  "blocks": [],
- "warnings": [
-  {
-   "symbol": "BRSAN",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  },
-  {
-   "symbol": "DURDO",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  },
-  {
-   "symbol": "ENERY",
-   "kind": "price_lost",
-   "text": "Fiyat dün vardı, bugün gelmedi"
-  },
-  {
-   "symbol": "GZNMI",
-   "kind": "price_lost",
-   "text": "Fiyat dün vardı, bugün gelmedi"
-  },
-  {
-   "symbol": "HATEK",
-   "kind": "price_lost",
-   "text": "Fiyat dün vardı, bugün gelmedi"
-  },
-  {
-   "symbol": "MACKO",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  },
-  {
-   "symbol": "PETUN",
-   "kind": "period_back",
-   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
-  },
-  {
-   "symbol": "RODRG",
-   "kind": "price_lost",
-   "text": "Fiyat dün vardı, bugün gelmedi"
-  }
- ],
- "warning_count": 8,
+ "warnings": [],
+ "warning_count": 0,
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-27T22:58+00:00",
+ "previous_updated_at": "2026-12-28T20:10+00:00",
  "rejected_updated_at": null
 }
