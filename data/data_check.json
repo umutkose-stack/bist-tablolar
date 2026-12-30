@@ -1,12 +1,68 @@
 {
- "checked_at": "2026-12-29T19:55+00:00",
- "status": "ok",
+ "checked_at": "2026-12-30T20:26+00:00",
+ "status": "warn",
  "blocks": [],
- "warnings": [],
- "warning_count": 0,
+ "warnings": [
+  {
+   "symbol": "AKBNK",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "ALBRK",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "ALKLC",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "ASGYO",
+   "kind": "price_lost",
+   "text": "Fiyat dün vardı, bugün gelmedi"
+  },
+  {
+   "symbol": "BERA",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "CRFSA",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "ENTRA",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "HEKTS",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2024Q3)"
+  },
+  {
+   "symbol": "HURGZ",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "KONKA",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  },
+  {
+   "symbol": "MAVI",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q3)"
+  }
+ ],
+ "warning_count": 11,
  "notes": [],
  "new_count": 561,
  "previous_count": 561,
- "previous_updated_at": "2026-12-28T20:10+00:00",
+ "previous_updated_at": "2026-12-29T19:55+00:00",
  "rejected_updated_at": null
 }
