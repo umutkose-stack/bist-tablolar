@@ -1,12 +1,28 @@
 {
- "checked_at": "2026-12-31T19:54+00:00",
- "status": "ok",
+ "checked_at": "2027-01-01T19:56+00:00",
+ "status": "warn",
  "blocks": [],
- "warnings": [],
- "warning_count": 0,
+ "warnings": [
+  {
+   "symbol": "ACSEL",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q4)"
+  },
+  {
+   "symbol": "BETAE",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q4)"
+  },
+  {
+   "symbol": "VEYAS",
+   "kind": "period_back",
+   "text": "Son bilanço dönemi geriye gitti (2026Q3 → 2025Q4)"
+  }
+ ],
+ "warning_count": 3,
  "notes": [],
  "new_count": 560,
- "previous_count": 561,
- "previous_updated_at": "2026-12-30T20:26+00:00",
+ "previous_count": 560,
+ "previous_updated_at": "2026-12-31T19:54+00:00",
  "rejected_updated_at": null
 }
